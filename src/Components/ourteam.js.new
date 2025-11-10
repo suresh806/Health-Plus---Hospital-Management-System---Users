@@ -1,0 +1,47 @@
+import "./about.css";
+import "./team.css";
+import { FiHome } from "react-icons/fi";
+import NavBars from "../Sections/navbar";
+import Footer from "../Sections/footer";
+import { FaPhone, FaCalendarAlt, FaStethoscope } from "react-icons/fa";
+import member1 from "../Assets/member1.22ac1d59.jpg";
+import member2 from "../Assets/member2.d03a0686.jpg";
+import member3 from "../Assets/member3.0d822ecc.jpg";
+import member4 from "../Assets/member4.9045579a.jpg";
+import member5 from "../Assets/member5.24eb1821.jpg";
+import member6 from "../Assets/member6.be2a77ad.jpg";
+import ToTop from "../Sections/totop";
+import { Link } from "react-router-dom";
+
+function OurTeam() {
+  return (
+    <div>
+      <NavBars />
+      <div className="page-banner-new">
+        <div className="banner-shapes">
+          <div className="banner-shape-1"></div>
+          <div className="banner-shape-2"></div>
+        </div>
+        <div className="container">
+          <div className="banner-content-new">
+            <h1 className="banner-title-new">Meet Our Expert Doctors</h1>
+            <p className="banner-subtitle-new">Experienced Healthcare Professionals at Your Service</p>
+            <div className="banner-navigation-new">
+              <Link to="/" className="nav-button-new">
+                <FiHome className="nav-icon" />
+                <span>Home</span>
+              </Link>
+              <div className="nav-separator-new"></div>
+              <div className="nav-button-new active">
+                <span>Doctors</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      {/* Rest of your existing content */}
+    </div>
+  );
+}
+
+export default OurTeam;

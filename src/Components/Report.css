@@ -1,0 +1,304 @@
+.reportTables {
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(86, 90, 207, 0.1);
+  padding: 1.5rem;
+}
+
+.reports-summary {
+  margin-bottom: 2rem;
+}
+
+.reports-summary h2 {
+  color: #1f2278;
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.reports-summary p {
+  color: #666;
+  font-size: 1rem;
+}
+
+.reportTables table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.reportTables th {
+  background: linear-gradient(45deg, #565acf, #6065d4);
+  color: white;
+  font-weight: 600;
+  padding: 16px;
+  text-align: left;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+.reportTables th:first-child {
+  border-top-left-radius: 12px;
+}
+
+.reportTables th:last-child {
+  border-top-right-radius: 12px;
+}
+
+.reportTables td {
+  padding: 16px;
+  border-bottom: 1px solid rgba(86, 90, 207, 0.1);
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.reportTables tr:hover td {
+  background-color: #f8f9ff;
+}
+.reportContainer {
+  width: 90%;
+  max-width: 800px;
+  margin: 2rem auto;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(86, 90, 207, 0.12);
+  overflow: hidden;
+}
+
+.reportLogin {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #f8f9ff;
+  border-radius: 16px;
+  margin: 2rem auto;
+  max-width: 600px;
+}
+
+.reportLogin h1 {
+  color: #1f2278;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.reportLogin h1:last-child {
+  color: #565acf;
+  font-size: 1.4rem;
+}
+
+.reportHeading {
+  background: linear-gradient(45deg, #565acf, #6065d4);
+  padding: 2.5rem 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.reportHeading::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.reportHeading h1 {
+  color: white;
+  font-weight: 700;
+  font-size: 2rem;
+  position: relative;
+  margin: 0;
+}
+.reportDetail {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 2rem;
+  background: #f8f9ff;
+}
+
+.reportDetail > div {
+  flex: 1;
+  min-width: 300px;
+}
+
+.reportDetail h3 {
+  color: #1f2278;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.reportDetail h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(45deg, #565acf, #f17732);
+  border-radius: 2px;
+}
+
+.reportDetail p {
+  margin: 1rem 0;
+  color: #333;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+}
+
+.reportDetail p span {
+  color: #565acf;
+  font-weight: 500;
+  min-width: 120px;
+}
+
+.reportMedical {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 2rem;
+  border-top: 2px dashed rgba(86, 90, 207, 0.1);
+}
+
+.reportMedical h3 {
+  color: #1f2278;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.reportMedical > div {
+  flex: 1;
+  min-width: 250px;
+}
+
+.reportMedical .medical-labels p {
+  color: #565acf;
+  font-weight: 500;
+  margin: 1rem 0;
+}
+
+.reportMedical .medical-values p {
+  color: #333;
+  margin: 1rem 0;
+}
+
+.reportMedicines {
+  padding: 2rem;
+  border-top: 2px dashed rgba(86, 90, 207, 0.1);
+}
+
+.reportMedicines h3 {
+  color: #1f2278;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.reportMedicines table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 1rem;
+}
+
+.reportMedicines th {
+  background: #f0f2ff;
+  color: #565acf;
+  font-weight: 600;
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 2px solid rgba(86, 90, 207, 0.1);
+  font-size: 0.9rem;
+}
+
+.reportMedicines td {
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(86, 90, 207, 0.1);
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.reportMedicines tr:hover td {
+  background: #f8f9ff;
+}
+
+.reportDate {
+  padding: 1.5rem 2rem;
+  background: #f8f9ff;
+  border-top: 2px dashed rgba(86, 90, 207, 0.1);
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.reportDate p {
+  color: #565acf;
+  font-size: 0.9rem;
+  margin: 0;
+  font-weight: 500;
+}
+
+.download-btn-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.download-btn {
+  background: linear-gradient(45deg, #565acf, #6065d4);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 28px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 15px rgba(86, 90, 207, 0.2);
+}
+
+.download-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(86, 90, 207, 0.3);
+  background: linear-gradient(45deg, #6065d4, #565acf);
+}
+
+.download-btn:active {
+  transform: translateY(0);
+}
+
+.download-btn i {
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .reportContainer {
+    width: 95%;
+  }
+  
+  .reportDetail, .reportMedical {
+    padding: 1.5rem;
+  }
+  
+  .reportHeading h1 {
+    font-size: 1.5rem;
+  }
+  
+  .reportDetail p span {
+    min-width: 100px;
+  }
+  
+  .reportMedicines {
+    padding: 1.5rem;
+    overflow-x: auto;
+  }
+}

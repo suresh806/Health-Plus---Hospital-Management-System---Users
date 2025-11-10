@@ -1,0 +1,471 @@
+.footer {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  background: linear-gradient(135deg, #161a43 0%, #252983 100%);
+  color: #fff;
+  font-size: 15px;
+  padding-top: 80px;
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.footer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 70%);
+  pointer-events: none;
+}
+
+.footer-top {
+  padding: 0 0 50px;
+  position: relative;
+}
+
+.footer-top::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23FFFFFF' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.widget {
+  margin-bottom: 40px;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  margin-bottom: 25px;
+  transition: transform 0.3s ease;
+  margin-top: 50px;
+  width: fit-content;
+}
+
+.logo-link:hover {
+  transform: translateY(-3px);
+}
+
+.logo-icon {
+  font-size: 40px;
+  color: #ff6b6b;
+  margin-right: 10px;
+  margin-top: 0px;
+}
+
+.logo-text {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.logo-health {
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.logo-plus {
+  color: #ff6b6b;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+footer .footer-logo {
+  max-width: 190px;
+  margin-bottom: 25px;
+}
+
+footer .ft-contact p {
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+footer .ft-contact .contact-bx {
+  display: flex;
+  align-items: center;
+}
+
+footer .ft-contact .contact-bx .icon svg {
+  font-size: 24px;
+  color: #fff;
+  margin-right: 15px;
+  background-color: #f17732;
+  padding: 17px;
+  border-radius: 30px 30px 0 30px;
+  width: 58px;
+  height: 58px;
+  line-height: 58px;
+  text-align: center;
+}
+
+footer .ft-contact .contact-bx .contact-number span {
+  color: #f17732;
+  font-size: 14px;
+  margin-bottom: 5px;
+  font-weight: 600;
+  display: block;
+}
+
+footer .ft-contact .contact-bx .contact-number .number {
+  margin-bottom: 0;
+  font-size: 20px;
+  color: #1f2278;
+  font-weight: 700;
+}
+
+footer .widget .footer-title {
+  margin-bottom: 30px;
+  position: relative;
+  padding-bottom: 20px;
+  font-size: 24px;
+}
+
+footer .widget .footer-title:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 85px;
+  height: 4px;
+  background-color: #565acf;
+  background-repeat: no-repeat;
+}
+
+footer .widget ul {
+  margin-bottom: 0;
+  padding-left: 0;
+}
+
+.hospital-motto {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.contact-details {
+  margin-top: 20px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  color: rgba(255, 255, 255, 0.8);
+  transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+  color: #ff6b6b;
+  transform: translateX(5px);
+}
+
+.contact-item svg {
+  margin-right: 12px;
+  font-size: 16px;
+  color: #ff6b6b;
+}
+
+.footer-title {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  position: relative;
+  padding-bottom: 12px;
+  margin-top: 50px;
+}
+
+.footer-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50px;
+  height: 2px;
+  background: #ff6b6b;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links li a {
+  display: flex;
+  align-items: center;
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-links li a:hover {
+  color: #ff6b6b;
+  transform: translateX(5px);
+}
+
+.footer-links li a svg {
+  font-size: 12px;
+  margin-right: 8px;
+  color: #ff6b6b;
+}
+
+.newsletter-box {
+  margin-bottom: 30px;
+}
+
+.newsletter-box p {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 20px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+}
+
+.social-link {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  color: #fff;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.social-link:hover {
+  background: #ff6b6b;
+  transform: translateY(-5px);
+  color: #fff;
+}
+
+.emergency-box {
+  background: rgba(255, 107, 107, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid rgba(255, 107, 107, 0.2);
+}
+
+.emergency-box h4 {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.emergency-number {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ff6b6b;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.emergency-number svg {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.footer-bottom {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 20px 0;
+  position: relative;
+  z-index: 1;
+}
+
+.copyright-text {
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+  font-size: 14px;
+}
+
+.developer-text {
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+  font-size: 14px;
+  text-align: right;
+}
+
+.developer-text a {
+  color: #ff6b6b;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.developer-text a:hover {
+  color: #fff;
+}
+
+.footer .footer-bottom .copyright-text a {
+  text-decoration: none;
+  color: #f17732 !important;
+  font-weight: 500 !important;
+  margin-left: 5px;
+}
+
+.footer:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  z-index: -1;
+  background-position: 0 0;
+}
+
+@media (max-width: 991px) {
+  .footer {
+    padding-top: 60px;
+  }
+
+  .footer-title {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .logo-text {
+    font-size: 24px;
+  }
+
+  .logo-icon {
+    font-size: 32px;
+  }
+
+  .emergency-box {
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .footer {
+    padding-top: 40px;
+  }
+
+  .widget {
+    margin-bottom: 30px;
+  }
+
+  .developer-text {
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .copyright-text {
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .emergency-box {
+    text-align: center;
+  }
+
+  .emergency-number {
+    justify-content: center;
+  }
+
+  .contact-details {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 575px) {
+  .footer-top {
+    padding-bottom: 30px;
+  }
+
+  .footer-logo .logo-link {
+    justify-content: center;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    margin-top: 20px;
+  }
+
+  .logo-icon {
+    margin-right: 8px;
+    font-size: 32px;
+  }
+
+  .logo-text {
+    font-size: 24px;
+  }
+
+  .newsletter-box {
+    text-align: center;
+  }
+
+  .hospital-motto {
+    text-align: center;
+  }
+
+  .footer-title::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  footer .widget .footer-title:after {
+    background-color: transparent;
+  }
+
+  .footer-title {
+    text-align: center;
+    text-decoration: underline;
+    text-underline-offset: 25px;
+    text-decoration-color: #565acf;
+    text-decoration-thickness: 4px;
+  }
+
+  .footer-links li a {
+    justify-content: center;
+  }
+
+  .contact-item {
+    justify-content: center;
+  }
+
+  .widget {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}

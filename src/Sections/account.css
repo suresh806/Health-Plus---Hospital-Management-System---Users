@@ -1,0 +1,245 @@
+.account-wraper1 {
+  padding: 60px 0 120px;
+  background: linear-gradient(135deg, #f8faff 0%, #f0f3ff 100%);
+  margin-top: 6%;
+}
+
+.header-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  background: linear-gradient(45deg, #1f2278, #565acf);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+}
+
+.header-subtitle {
+  font-size: 18px;
+  color: #565acf;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-sp2 {
+  padding: 40px 0;
+  position: relative;
+}
+
+.section-sp2::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(../Assets/appointment-sec.png);
+  background-repeat: no-repeat;
+  background-position: 20px 140px;
+  opacity: 0.1;
+}
+
+.appointment-form {
+  background-color: #fff;
+  box-shadow: 0 15px 40px rgba(31, 34, 120, 0.1);
+  border-radius: 16px;
+  padding: 40px;
+  position: relative;
+  margin: 0 auto;
+  transition: transform 0.3s ease;
+  max-width: 800px;
+}
+
+.appointment-form h3 {
+  margin-bottom: 15px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #1f2278;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.appointment-subtitle {
+  color: #565acf;
+  margin-bottom: 30px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.form-wraper .form-group {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.form-label {
+  font-size: 13px;
+  color: #565acf;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.form-wraper .form-control {
+  border: 1px solid rgba(86, 90, 207, 0.15);
+  border-radius: 8px;
+  height: 42px;
+  font-weight: 500;
+  font-size: 14px;
+  color: #333;
+  padding: 8px 15px;
+  transition: all 0.3s ease-in-out;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(31, 34, 120, 0.05);
+}
+
+.form-wraper .form-control:focus {
+  border-color: #565acf;
+  box-shadow: 0 0 0 3px rgba(86, 90, 207, 0.1);
+  outline: none;
+}
+
+.form-wraper textarea.form-control {
+  height: auto;
+  min-height: 80px;
+  resize: vertical;
+  padding: 12px 15px;
+}
+
+.appointment-form .submit-btn {
+  width: 100%;
+  margin-top: 15px;
+  background: linear-gradient(45deg, #565acf, #f17732);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 25px;
+  line-height: 1.4;
+  border-radius: 8px;
+  border: none;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.appointment-form .submit-btn:hover {
+  background: linear-gradient(45deg, #f17732, #565acf);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(86, 90, 207, 0.2);
+}
+
+.appointment-form .submit-btn:active {
+  transform: translateY(0);
+}
+
+.appointment-form .submit-btn i {
+  margin-right: 8px;
+}
+
+/* Loading state */
+.appointment-form .submit-btn span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.appointment-form:after {
+  content: "";
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  border-radius: 40px;
+  width: 100%;
+  height: 100%;
+  border: 2px solid #565acf;
+  z-index: -1;
+}
+
+.appointment-thumb {
+  width: 650px;
+  margin-left: 0;
+  position: relative;
+}
+
+img {
+  border-style: none;
+  height: auto;
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+.appointment-thumb .images-group .img1 {
+  height: 400px;
+  right: 20px;
+  bottom: 16px;
+  -webkit-animation: left-right 2s infinite alternate;
+  animation: left-right 2s infinite alternate;
+}
+
+.appointment-thumb .images-group img {
+  position: absolute;
+}
+
+@keyframes left-right {
+  0% {
+    right: 20px;
+  }
+  100% {
+    right: 35px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .page-header {
+    padding: 60px 0 30px;
+  }
+
+  .page-header .header-title {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: 50px 0 25px;
+  }
+
+  .page-header .header-title {
+    font-size: 32px;
+  }
+
+  .page-header .header-subtitle {
+    font-size: 16px;
+  }
+
+  .appointment-form {
+    padding: 30px 20px;
+    margin: 0 15px;
+  }
+
+  .appointment-form h3 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 576px) {
+  .page-header {
+    padding: 40px 0 20px;
+  }
+
+  .page-header .header-title {
+    font-size: 28px;
+  }
+
+  .account-wraper1 {
+    padding: 40px 0 80px;
+  }
+
+  .appointment-form {
+    padding: 25px 15px;
+  }
+
+  .appointment-form h3 {
+    font-size: 24px;
+  }
+}
